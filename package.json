@@ -43,7 +43,14 @@
 		"dist"
 	],
 	"engines": {
-		"node": ">= 18"
+		"node": ">=18"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": ">=12 <13",
+			"onFail": "error"
+		}
 	},
 	"scripts": {
 		"build": "node esbuild",
